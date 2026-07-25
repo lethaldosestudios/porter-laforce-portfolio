@@ -8,6 +8,10 @@ The companion repository for my portfolio, built and hosted with [Zo Space](http
 
 Zo Space is the source of truth for the live portfolio. This repository keeps the project identity, route inventory, and maintenance notes in GitHub without pretending the managed Zo Space routes are a local build.
 
+## Try Zo Computer
+
+I build and host this portfolio with Zo Computer. [Join Zo through my invite link](https://zo-computer.cello.so/yoI27JaRtYy).
+
 ## Current direction
 
 - Dark, editorial, high-contrast visual system
